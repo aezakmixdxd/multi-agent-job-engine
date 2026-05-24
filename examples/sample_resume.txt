@@ -1,0 +1,53 @@
+Dimas Rizki
+Jakarta, Indonesia | dimas.rizki@example.com | github.com/dimasrizki | linkedin.com/in/dimasrizki
+
+SUMMARY
+Aspiring Data Analyst with hands-on experience building automated data pipelines and
+multi-agent AI systems. Strong in Python, SQL, and statistical analysis. Comfortable
+shipping production-grade tooling solo.
+
+SKILLS
+Languages: Python, SQL, JavaScript
+Data: pandas, numpy, matplotlib, seaborn, plotly, BigQuery (basic), PostgreSQL
+Tools: Git, Docker, FastAPI, Streamlit, Jupyter
+Statistics: hypothesis testing, confidence intervals, A/B test design, regression
+Other: REST APIs, web scraping, async Python, agent orchestration
+
+PROJECTS
+
+Multi-Agent Job Application Engine — github.com/dimasrizki/job-agent
+Stack: Python, asyncio, OpenAI API, Pydantic, FastAPI, Streamlit
+- Built 7-agent pipeline (JD parser, resume parser, gap, portfolio, cover letter, ATS, critic)
+  with reflection loop. Cuts manual application prep from 90min to 4min per role.
+- Long-chain orchestration with parallel agent execution; bounded-concurrency batch mode
+  processes 20 JDs in ~6min.
+- ATS scorer combines deterministic keyword scan + LLM judgment for hallucination-safe scores.
+
+Crypto TA Dashboard — github.com/dimasrizki/binance-dashboard
+Stack: Python, pandas, matplotlib, Binance REST API
+- Multi-timeframe (15m/1h/4h) technical analysis: EMA20/50/200, MACD, swing-cluster S/R.
+- Generates publication-ready charts on-demand via Telegram bot. ~200 chart requests/month.
+
+Cohort Retention Notebook — github.com/dimasrizki/cohort-analysis
+Stack: Python, pandas, SQL, Jupyter
+- Built reusable cohort/retention analysis on a public e-commerce dataset (1.5M rows).
+- Identified that month-2 retention dropped 18% for users who skipped onboarding step 3.
+
+EXPERIENCE
+
+Freelance Automation Developer — Self-employed (2024 — present)
+- Shipped 6 production scripts/pipelines for SMB clients (data scraping, API integration,
+  reporting automation). Cut one client's weekly reporting from 4hr to 15min.
+- Built and maintain personal multi-agent system used daily for trading research and ops.
+
+EDUCATION
+B.Sc. Informatics — Universitas Indonesia (2021 — 2025), GPA 3.62/4.00
+Coursework: Statistics, Database Systems, Machine Learning, Algorithms
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate (2024)
+- DataCamp: SQL Fundamentals, Statistical Thinking in Python
+
+LINKS
+GitHub: github.com/dimasrizki
+Portfolio: dimasrizki.dev

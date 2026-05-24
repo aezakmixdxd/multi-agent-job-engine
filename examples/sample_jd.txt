@@ -1,0 +1,34 @@
+Junior Data Analyst — PT Aksara Data Indonesia (Hybrid, Jakarta)
+
+About us
+Aksara Data is a fast-growing fintech serving 2M+ users across SEA. We're hiring a Junior
+Data Analyst to join our 6-person Analytics squad supporting Product and Marketing.
+
+What you'll do
+- Build and maintain SQL pipelines for product KPI dashboards (retention, cohort, funnel)
+- Run A/B test analysis end-to-end: experiment design → readout → recommendation
+- Partner with PMs on weekly business reviews; turn ambiguous questions into measurable analyses
+- Own the Looker / Metabase dashboards for one product area
+- Document findings clearly for non-technical stakeholders
+
+Requirements (must have)
+- 0-2 years experience (fresh grads with strong portfolio welcome)
+- Strong SQL (window functions, CTEs, query optimization)
+- Python for data analysis: pandas, numpy, matplotlib/seaborn
+- Statistics fundamentals: hypothesis testing, confidence intervals, common bias pitfalls
+- Comfortable in Git + collaborative code review
+
+Nice to have
+- Experience with dbt, Airflow, or modern data stack
+- BigQuery or Snowflake exposure
+- A/B testing platforms (Optimizely, GrowthBook, Statsig)
+- Tableau or Looker dashboard authoring
+- Prior internship or capstone in fintech/e-commerce
+
+What we offer
+- Competitive salary, equity for high performers
+- Hybrid (3 days office, 2 days remote)
+- Learning budget IDR 5M/year
+
+How to apply
+Send your resume and a link to one project (GitHub, Notion, Tableau Public) to careers@aksaradata.id.
